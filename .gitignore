@@ -1,0 +1,37 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Testing
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+*.swp
+
+# Media files — never commit audio/video into the repo
+*.mp3
+*.mp4
+*.m4a
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.mov
+*.flv
+*.wav
+*.aiff
+*.aif
+*.ogg
+*.opus
+*.flac

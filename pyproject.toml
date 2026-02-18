@@ -1,0 +1,21 @@
+[project]
+name = "2026-videos"
+version = "0.1.0"
+description = "DJ Metadata Fixer — Tag & rename music/video files for Rekordbox, Serato, Traktor"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "customtkinter>=5.2.2",
+    "mutagen>=1.47.0",
+]
+
+[project.scripts]
+dj-fix = "dj_metadata_fixer.app:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
