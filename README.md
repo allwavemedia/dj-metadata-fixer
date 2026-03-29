@@ -174,8 +174,11 @@ uv sync --group dev
 | `remixer` | `TXXX:REMIXER` | `----:com.apple.iTunes:REMIXER` | — |
 | `label` | `TXXX:LABEL` | `----:com.apple.iTunes:LABEL` | — |
 | `rating` | `TXXX:RATING` | `----:com.apple.iTunes:RATING` | — |
+| `bpm` | `TBPM` | `tmpo` | `bpm` |
+| `Emoji` | `SERATO RATING EMOJI` | `` | `` |
+| `Play Count` | `SERATO_PLAYCOUNT` | `` | `` |
 
-App-only fields (`color`, `gain`, `play_count`, `first_seen`, `first_play`, `last_play`, `user1`, `user2`) are stored in the app state only and are never written to the file.
+App-only fields (`color`, `gain`, `first_seen`, `first_play`, `last_play`, `user1`, `user2`) are stored in the app state only and are never written to the file.
 
 ---
 
